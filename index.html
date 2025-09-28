@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart</title>
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+  />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Shopping Cart</h1>
+
+  <div class="cart-container">
+    <!-- Product 1 -->
+    <div class="card">
+      <i class="fas fa-heart"></i>
+      <img src="baskets.png" alt="Basket" />
+      <h3>Baskets</h3>
+      <p class="price"><span class="unit-price">100</span> $</p>
+
+      <div class="controls">
+        <i class="fas fa-minus-circle"></i>
+        <span class="quantity">1</span>
+        <i class="fas fa-plus-circle"></i>
+      </div>
+
+      <i class="fas fa-trash-alt"></i>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="card">
+      <i class="fas fa-heart"></i>
+      <img src="socks.png" alt="Socks" />
+      <h3>Socks</h3>
+      <p class="price"><span class="unit-price">20</span> $</p>
+
+      <div class="controls">
+        <i class="fas fa-minus-circle"></i>
+        <span class="quantity">1</span>
+        <i class="fas fa-plus-circle"></i>
+      </div>
+
+      <i class="fas fa-trash-alt"></i>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="card">
+      <i class="fas fa-heart"></i>
+      <img src="bag.png" alt="Bag" />
+      <h3>Bag</h3>
+      <p class="price"><span class="unit-price">50</span> $</p>
+
+      <div class="controls">
+        <i class="fas fa-minus-circle"></i>
+        <span class="quantity">1</span>
+        <i class="fas fa-plus-circle"></i>
+      </div>
+
+      <i class="fas fa-trash-alt"></i>
+    </div>
+  </div>
+
+  <!-- Total -->
+  <div class="total-container">
+    Total: <span class="total">0 $</span>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
